@@ -7,4 +7,5 @@ EOP take the concept of a class and separate attributes from methods by creating
 * have small object as possible with useful minimum behaviors
 * create simple class inheritance but reusable and expandable
 * do not force inheritance just to obtain reusable methods
+
 To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic inheritance, object recycling.
