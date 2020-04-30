@@ -1,14 +1,22 @@
+EOP is not an innovation, it don't want introduce a new way of thinking, it simply wants to tidy up and wants to point out to do things well there is a simpler system, which could improve development.
+Imagine you have class in OOP, now you can separate the states variables from functions in two containers but maintain a link between them without lose functionality. 
+* We call Entity who contains the attributes of the class which maintain the instance state 
+* We call Controller who manage the methods and costructors of class and change instance behaviors.
 
+Entity and controller work together like an object created with class, it is possible to create a new instance, use methods, access to attributes but with some precautions. Each Entity-Controller instance can be reinitilized more and more time changing behaviors but not the state.
+One entity can work with its Controller or another, the importance stay on Controllers definitions, also both Entities and controllers can be extend using inheritance. 
+The inheritance of an instance can change by generating dinamic inheritance, as if we could change class hierarchy of an initialized object.
 
- (di seguito semplicemnte chiamato il paradigma), che non è completamente un’innovazione ma più che altro una rivisitazione. In OOP separando le variabili di stato dai metodi che appartengono ad una classe possiamo ottenere relazioni molti a molti fra contenitori di variabili e cotenitori di metodi. Quindi l’oggetto creato può essere figlio di infinite combinazioni dei contenitori complicando anche i concetti di ereditarietà. Il paradigma fornisce strumenti aggiuntivi e logiche di programmazione che risolvono il problema dell’ereditarietà soggettiva (chiamata anche ereditarietà dinamica), infatti un istanza in EOP può assumere un comportamento dinamico come se in OOP potessimo cambiare classe d’appartenenza di un oggetto a runtime.
+Thanks to these functionalities EOP optimizes code reuse, error limitation, separation of concerns, memory savings.
+If we could assign a dimensional order for the programming paradigms:
+* Structured Programming is 1D because the instance of data structure can change by functions. 
+* OOP is 2D because the instance of an object can change by class type and methods.
+* EOP is 3D because the instance of an object can change by entity, controller and methods.
 
-Il paradigma EOP (Entity Oriented Programming) utilizza due concetti principali :
-    • Entità: è una struttura dati di un tipo ben definito, è il contenitore di variabili di stato all’interno di una classe. Una volta inizializzata con un Controller allora potrà usare i metodi di questo.
-    • Controller: gestisce la logica di business, dall’inizializzazione alla lettura e modifica di una entity. Contiene i costruttori e i metodi di una classe. Può contenere anche variabili di stato ma non rimarranno legate all’entity e quindi inaccessibili all’esterno del contenitore.
-Il paradigma nasce per superare i limiti della programmazione orientata agli oggetti, ottimizzando il riutilizzo del codice, la limitazione degli errori e la separazione del codice. Se consideriamo la programmazione Object-Oriented basata su due dimensioni (classi e metodi) rispetto alla programmazione strutturale che ha una sola dimensione (funzioni), possiamo dire che la programmazione Entity-Oriented aggiunge una terza dimensione (entity, controller, metodi).
+To learn carefully the EOP details you need to know the main paradigms of software programming: imperative and structured programming, thus object oriented programming, in fact we can considerate this paradigm as a direct OOP descendant, which use the main functionalities as inheritance, polymorphism, encapsulation but seen from entity point of view, under a controller government, no more an object belonging to a class.
 
-Per spiegare in dettaglio il funzionamento del paradigma EOP bisogna conoscere bene i paradigmi principali della programmzione, in particolare i concetti base della programmazione imperativa e quella strutturata, quindi in modo approfondito il paradigma per la programmazione orientata ad oggetti. Possiamo infatti considerare questo paradigma un diretto discendente della OOP, che usa le funzionalità più importanti come ereditarietà, polimorfismo, incapsulamento ma viste dal punto di vista di un’entità governata da un Controller e non di un oggetto appartenente a una Classe.
+_"Make everything as simple as possible, but not simpler" - Albert Einstein_
 
-"Make everything as simple as possible, but not simpler" - Albert Einstein
+**EOP == KISS**
 
-EOP mantiene non vuole complicare la programmazione, anzi semmai semplificarla, in piena regola KISS. Inoltre si vuole dare meno libertà al programmatore evitando mille modi di fare una cosa ed averne soltanto uno, ma espandibile e riutilizzabile, lasciando che la fantasia non venga limitata dalle imposizioni tecniche.
+EOP tries to give less freedom to the programmer avoiding a thousand ways of doing one thing, the way is one only, but expandable and reusable, letting the imagination not be limited by technical impositions.
