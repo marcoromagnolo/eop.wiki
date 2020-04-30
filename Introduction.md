@@ -17,6 +17,6 @@ To learn carefully the EOP details you need to know the main paradigms of softwa
 
 _"Make everything as simple as possible, but not simpler" - Albert Einstein_
 
-**EOP == KISS**
+**EOP principle == [KISS principle](https://en.wikipedia.org/wiki/KISS_principle)**
 
 EOP tries to give less freedom to the programmer avoiding a thousand ways of doing one thing, the way is one only, but expandable and reusable, letting the imagination not be limited by technical impositions.
