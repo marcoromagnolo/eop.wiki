@@ -6,3 +6,15 @@ Entity is a structure well defined intended to contain only data: primitive vars
 It is a simple container that contains only fields, as a simple class with only attributes. Next we will see how to use an entity as argument in controller methods input.
 
 ### Fields
+In OOP classes we can find visibility attribute specifiers used for limit public access on these like public, protected and private key words. In the entity it is not necessary to specify limitations because the fields should be always accessible directly without calling methods because entity do not support functions in its structure. So we can say that entity fields are always public.
+In fact when a controller will chose to work with an entity, no fields can be added or removed from the structure through its methods, but only changes the already defined fields.
+
+### Controller Link
+Entity is the main actor on this paradigm, because it maintain the instance related to its fields state, thus contain a link with the controller that using it. Yes the entity is made to be used from controller and not the other way around, this behavior permit to separate concerns but maintain the same functionalities of an object in OOP, by calling methods and access attributes. The entity work as an object after it was been "influenced" from a controller.
+On the next chapters when we speak about "entity is initialized with controller" or more simply "entity is initialized", it means that (with and example): 
+1. a well defined EntityX is instantiated with ControllerY
+2. the instance created can access to EntityX fields and use the ControllerY methods
+3. EntityX is  linked to ControllerY
+
+### Sub-Type
+An entity can be extended with one or more entities to favor sub-typing according to the principles of inheritance. 
