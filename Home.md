@@ -10,7 +10,7 @@ EOP take the concept of a class and separate attributes from methods by creating
 
 To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic inheritance, object recycling.
 
-* Index
+* Home
 * Introduction
 * Entity
   - Structure
