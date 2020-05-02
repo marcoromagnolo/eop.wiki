@@ -1,9 +1,9 @@
-EOP is not an innovation, it don't want introduce a new way of thinking, it simply wants to tidy up and wants to point out to do things well there is a simpler system, which could improve development.
-Imagine you have class in OOP, now you can separate the states variables from functions in two containers but maintain a link between them without lose functionality. 
+EOP is not an innovation, it doesn't introduce a new way of thinking, it simply wants to tidy up and to point out that  there is a simpler way to improve software development.
+Imagine you have class in OOP and you can separate the states variables from functions in two containers but maintain a link between them without lose functionalities. 
 * We call Entity who contains the attributes of the class which maintain the instance state 
-* We call Controller who manage the methods and costructors of class and change instance behaviors.
+* We call Controller who manage the methods of class and change instance behaviors.
 
-Entity and controller work together like an object created with class, it is possible to create a new instance, use methods, access to attributes but with some precautions. Each Entity-Controller instance can be reinitilized more and more time changing behaviors but not the state.
+Entity and controller work together like an object created with class, it is possible to create a new instance, use methods, access to attributes but with some precautions. Each Entity-Controller instance can be reinitialized more and more time changing behaviors but not the state.
 One entity can work with its Controller or another, the importance stay on Controllers definitions, also both Entities and controllers can be extend using inheritance. 
 The inheritance of an instance can change by generating dinamic inheritance, as if we could change class hierarchy of an initialized object.
 
