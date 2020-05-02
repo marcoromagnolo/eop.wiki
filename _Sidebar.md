@@ -3,6 +3,7 @@
 * [Entity](https://github.com/marcoromagnolo/eop/wiki/Entity)
   - [Structure](https://github.com/marcoromagnolo/eop/wiki/Entity#Structure)
   - [Fields](https://github.com/marcoromagnolo/eop/wiki/Entity#Fields)
+  - [Controller Link](https://github.com/marcoromagnolo/eop/wiki/Entity#Controller Link)
   - [Sub-Type](https://github.com/marcoromagnolo/eop/wiki/Entity#Sub-Type)
 * [Controller](https://github.com/marcoromagnolo/eop/wiki/Controller)
   - Structure
