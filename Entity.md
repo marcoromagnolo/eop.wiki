@@ -17,4 +17,6 @@ On the next chapters when we speak about "entity is initialized with controller"
 3. EntityX is  linked to ControllerY
 
 ### Sub-Type
-An entity can be extended with one or more entities to favor sub-typing according to the principles of inheritance. 
+An entity can be extended with one or more entities to favor sub-typing according to the principles of inheritance. Being a component consisting of only fields, the final result of more extensions will be a sub-class with all attributes defined on super-classes as in a union operation between sets. Even in the case of cyclic redundancy, there will be no problems as the repeated field will be included only once. It is not possible to delete fields from an entity but only add them with its extension.
+
+![Entity Inheritance](img/EntityInheritance.png)
