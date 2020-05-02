@@ -40,6 +40,14 @@ When we initialize an Entity we do it through the constructor of the respective 
 
 *Initialization process from definition to instance creation*
 
+During the initialization process, paradigm respect all main GRASP patterns:
+*Creator: controller constructor has the task of create instance.
+*Controller: the controller has the goal to generate behaviors by manage and orchestrate the entity state.
+*Low Coupling: a low coupling between data of entities and methods of controllers.
+*High Cohesion: high cohesion between controllers sharing same entity
+*Polymorphism: behaviors changes related to the pair entity:controller with initialization and reset. 
+*Protected Variations: defining the internal attributes of a controller as private the changes made by other controllers are limited.
+
 ### Constructor
 
 ### Methods
