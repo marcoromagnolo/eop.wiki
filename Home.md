@@ -9,3 +9,27 @@ EOP take the concept of a class and separate attributes from methods by creating
 * do not force inheritance just to obtain reusable methods
 
 To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic inheritance, object recycling.
+
+* Index
+* Introduction
+* Entity
+  - Structure
+  - Fields
+  - Sub-Type
+* Controller
+  - Structure
+  - Initialization
+  - Constructor
+  - Methods
+  - Sub-Class
+  - Mixin
+* Functionalities
+  - Hyper-Polymorphism
+  - Dynamic methods
+  - Multiple inheritance
+* Implementations
+  - Memory management
+  - From OOP to EOP
+  - Example
+* Extra
+  - Cross Template
