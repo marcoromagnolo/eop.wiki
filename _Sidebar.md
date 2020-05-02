@@ -1,9 +1,9 @@
 * [Home](https://github.com/marcoromagnolo/eop/wiki)
 * [Introduction](https://github.com/marcoromagnolo/eop/wiki/Introduction)
 * [Entity](https://github.com/marcoromagnolo/eop/wiki/Entity)
-  - Structure
-  - Fields
-  - Sub-Type
+  - [Structure](https://github.com/marcoromagnolo/eop/wiki/Entity#Structure)
+  - [Fields](https://github.com/marcoromagnolo/eop/wiki/Entity#Fields)
+  - [Sub-Type](https://github.com/marcoromagnolo/eop/wiki/Entity#Sub-Type)
 * [Controller](https://github.com/marcoromagnolo/eop/wiki/Controller)
   - Structure
   - Initialization
