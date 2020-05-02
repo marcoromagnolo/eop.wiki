@@ -45,10 +45,15 @@ During the initialization process, paradigm respect all main GRASP patterns:
 *Controller: the controller has the goal to generate behaviors by manage and orchestrate the entity state.
 *Low Coupling: a low coupling between data of entities and methods of controllers.
 *High Cohesion: high cohesion between controllers sharing same entity
-*Polymorphism: behaviors changes related to the pair entity:controller with initialization and reset. 
+*Polymorphism: behaviors changes related to the pair entity:controller with initialization and reinitialization. 
 *Protected Variations: defining the internal attributes of a controller as private the changes made by other controllers are limited.
 
 ### Constructor
+In OOP the class contains all the definitions necessary to instantiate an object, in EOP instead we need to define an entity, which defines the data and a controller, which defines the behavior, the entity is initialized based on the controller constructor. Dividing into two concepts, however, allows you to use the native mechanisms of the OOP, also favoring a mechanism that entrusts responsibility to those who manage the state and those who manage the behavior respectively.
+
+When we invoke the controller manufacturer, we also initialize the entity, in fact it receives "special powers" that allow it to invoke the public methods of the controller. With the initialization of an entity we can say that it dress like a controller as long as the entity will not be destroyed, or at least until it is reinitialized, therefore dressed with another controller (or with the same, even if it has no sense else for recursion reasons).
+
+Constructor can only modify the internal attributes of the controller (not entity fields), in this way the entity:controller instance is idempotent to the invocation of the constructor, ergo to its initialization, therefore to change the state of the fields we will rely exclusively on the direct invocation of the public methods of the controller.
 
 ### Methods
 
