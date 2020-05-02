@@ -6,12 +6,12 @@
   - [Controller Link](https://github.com/marcoromagnolo/eop/wiki/Entity#Controller-Link)
   - [Sub-Type](https://github.com/marcoromagnolo/eop/wiki/Entity#Sub-Type)
 * [Controller](https://github.com/marcoromagnolo/eop/wiki/Controller)
-  - Structure
-  - Initialization
-  - Constructor
-  - Methods
-  - Sub-Class
-  - Mixin
+  - [Structure](https://github.com/marcoromagnolo/eop/wiki/Controller#Structure)
+  - [Initialization](https://github.com/marcoromagnolo/eop/wiki/Controller#Initialization)
+  - [Constructor](https://github.com/marcoromagnolo/eop/wiki/Controller#Constructor)
+  - [Methods](https://github.com/marcoromagnolo/eop/wiki/Controller#Methods)
+  - [Sub-Class](https://github.com/marcoromagnolo/eop/wiki/Controller#Sub-Class)
+  - [Mixin](https://github.com/marcoromagnolo/eop/wiki/Controller#Mixin)
 * [Functionalities](https://github.com/marcoromagnolo/eop/wiki/Functionalities)
   - Hyper-Polymorphism
   - Dynamic methods
