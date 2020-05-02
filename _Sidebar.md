@@ -1,21 +1,21 @@
-* Index
-* Introduction
-* Entity
+* [Home](https://github.com/marcoromagnolo/eop/wiki)
+* [Introduction](https://github.com/marcoromagnolo/eop/wiki/Introduction)
+* [Entity](https://github.com/marcoromagnolo/eop/wiki/Entity)
   - Structure
   - Fields
   - Sub-Type
-* Controller
+* [Controller](https://github.com/marcoromagnolo/eop/wiki/Controller)
   - Structure
   - Initialization
   - Constructor
   - Methods
   - Sub-Class
   - Mixin
-* Functionalities
+* [Functionalities](https://github.com/marcoromagnolo/eop/wiki/Functionalities)
   - Hyper-Polymorphism
   - Dynamic methods
   - Multiple inheritance
-* Implementations
+* [Implementations](https://github.com/marcoromagnolo/eop/wiki/Implementations)
   - Memory management
   - From OOP to EOP
   - Example
