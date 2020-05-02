@@ -10,19 +10,22 @@ EOP take the concept of a class and separate attributes from methods by creating
 
 To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic inheritance, object recycling.
 
-* Home
-* Introduction
-* Entity
-  - Structure
-  - Fields
-  - Sub-Type
-* Controller
-  - Structure
-  - Initialization
-  - Constructor
-  - Methods
-  - Sub-Class
-  - Mixin
+## Index
+
+* [Home](https://github.com/marcoromagnolo/eop/wiki)
+* [Introduction](https://github.com/marcoromagnolo/eop/wiki/Introduction)
+* [Entity](https://github.com/marcoromagnolo/eop/wiki/Entity)
+  - [Structure](https://github.com/marcoromagnolo/eop/wiki/Entity#Structure)
+  - [Fields](https://github.com/marcoromagnolo/eop/wiki/Entity#Fields)
+  - [Controller Link](https://github.com/marcoromagnolo/eop/wiki/Entity#Controller-Link)
+  - [Sub-Type](https://github.com/marcoromagnolo/eop/wiki/Entity#Sub-Type)
+* [Controller](https://github.com/marcoromagnolo/eop/wiki/Controller)
+  - [Structure](https://github.com/marcoromagnolo/eop/wiki/Controller#Structure)
+  - [Initialization](https://github.com/marcoromagnolo/eop/wiki/Controller#Initialization)
+  - [Constructor](https://github.com/marcoromagnolo/eop/wiki/Controller#Constructor)
+  - [Methods](https://github.com/marcoromagnolo/eop/wiki/Controller#Methods)
+  - [Sub-Class](https://github.com/marcoromagnolo/eop/wiki/Controller#Sub-Class)
+  - [Mixin](https://github.com/marcoromagnolo/eop/wiki/Controller#Mixin)
 * Functionalities
   - Hyper-Polymorphism
   - Dynamic methods
