@@ -94,3 +94,11 @@ B. ControllerA and ControllerB uses respectively EntityX and EntityY which have 
 C. ControllerA and ControllerB uses respectively EntityX and EntityY which extends EntityX, we can define a ControllerC that extends ControllerA e ControllerB.
 
 ### Mixin
+The Mixin technique allows you to easily reuse a controller code without specifying inheritance constraints. This programming logic has existed for some time and allows to use an alternative mechanism to multiple inheritance to allow easy reuse of the code, without establishing relationships between the classes (which would also extend unnecessary methods), as already happens in different OO languages ( Common List, Python, Ruby, Javascript, Swift, etc.).
+In EOP we cannot modify the instance of an Entity within the Controller that manages it, however we can create a copy and then act on it.
+An example:
+* if we have the EntityX used by the ControllerA, and we wanted to use only one of the methods of the ControllerB like testB(),
+* we could create a method in ControllerA called testA (), inside which we could go to invoke testB () through an instance of ControllerB,
+* inside testA (), we make a copy of the internal instance of EntityX (like copying "this" or "self" of an OOP class) and on that we go to initialize with the ControllerB, then we will invoke testB() and we will use it to return in output from testA().
+
+The copy function is always an expensive operation for a software, with this reason, this functionality is recommended in cases where the methods we want to reuse carry out an intense activity on the entity fields.
