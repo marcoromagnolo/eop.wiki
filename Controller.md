@@ -77,11 +77,20 @@ In the simplest of the inheritance logic, in the case of single inheritance we c
 
 In the picture there are 3 types of inheritance, but only 2 are corrects:
 A. ControllerA use EntityX, ControllerB can extends ControllerA by using EntityX.
-B. ControllerA use EntityX without constraints with EntityX, Controller B cannot extends ControllerA and use EntityY.
+B. ControllerA use EntityX which have no constraints with EntityX, Controller B cannot extends ControllerA and use EntityY.
 C. ControllerA use EntityX extends EntityY, ControllerB can use EntityY.
 
-Inheritance concepts
+The concept of multiple inheritance follows more or less the same rules defined in the C ++ language but with the addition of some exceptions regarding entities (same rules of single inheritance). Initialization calls the controller constructors according to the order in which they were declared, also in case of equal inherited methods it is necessary to specify a method that overrides in order not to leave the compiler in ambiguous situations.
 
+In the following example we can see three different multiple inheritance implementations that want to clarify the importance of the Entity in a Controller.
 
+![Multiple Inheritance](img/ControllerMultipleInheritance.png)
+
+*Different case of multiple inheritance*
+
+In the picture there are 3 types of inheritance, but only 2 are corrects:
+A. ControllerA and ControllerB uses EntityX, we can define a ControllerC use EntityX and extends ConotrollerA and ControllerB.
+B. ControllerA and ControllerB uses respectively EntityX and EntityY which have no inheritances constraints, we cannot define a ControllerC that extends ConotrollerA and ControllerB.
+C. ControllerA and ControllerB uses respectively EntityX and EntityY which extends EntityX, we can define a ControllerC that extends ControllerA e ControllerB.
 
 ### Mixin
