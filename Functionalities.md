@@ -17,5 +17,16 @@ We create three instances that invoke the test () method respectively:
 Three EntityX related instances initialized with three different controllers respectively, can be iterated in a list can invoke the test() method dynamically. If the entities had common inheritance we could increase the dynamism of the behavior by invoking methods that change different entities.
 The use of dynamic methods in EOP works differently than in OOP which instead allows the invocation of methods with the same signature on instances of different objects that however share the same superclass.
 
+### Dynamic inheritance
 
+Inheritance is determined by two components:
+* the entity is defined only once with specific fields, it can be extended but in that case we would define a new type of entity.
+* The controller can be defined using the same name but with different entities. In short, we could have a ControllerA for EntityX and a ControllerA for EntityY, with completely different methods since the entities are different and there are no inheritance constraints.
 
+But we want to give a useful and real example, so let's imagine we have two controller hierarchies that are based respectively on two entities, one extension of the other.
+
+![Dynamic Inheritance](img/DynamicInheritance.png)
+
+*Example of dynamic inheritance*
+
+In the picture we see the two main Entities which are Person and Professionist from which we start with the management of two respectively different Controller hierarchies. So we can initialize an instance of Professionist and use it with one of the Person Controllers, for example Reseller, without breaking the operating logic explained previously. In the case of Person, Reseller extends Supplier, while in the case of Professionist extends Agent. By reinitializing the Professionist instance with the Reseller extending the Agent, we will have made a change to its entire hierarchy, always maintaining the previous state contained in its fields. This movement of controllers allows you to change the associated inheritance constraints whenever we want, hence the name dynamic inheritance.
