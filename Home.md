@@ -26,10 +26,10 @@ To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic
   - [Methods](https://github.com/marcoromagnolo/eop/wiki/Controller#Methods)
   - [Sub-Class](https://github.com/marcoromagnolo/eop/wiki/Controller#Sub-Class)
   - [Mixin](https://github.com/marcoromagnolo/eop/wiki/Controller#Mixin)
-* Functionalities
-  - Hyper-Polymorphism
-  - Dynamic methods
-  - Multiple inheritance
+* [Functionalities](https://github.com/marcoromagnolo/eop/wiki/Functionalities)
+  - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
+  - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Hyper-polymorphism)
+  - [Multiple inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Multiple-inheritance)
 * Implementations
   - Memory management
   - From OOP to EOP
