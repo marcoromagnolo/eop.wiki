@@ -56,6 +56,11 @@ When we invoke the controller manufacturer, we also initialize the entity, in fa
 Constructor can only modify the internal attributes of the controller (not entity fields), in this way the entity:controller instance is idempotent to the invocation of the constructor, ergo to its initialization, therefore to change the state of the fields we will rely exclusively on the direct invocation of the public methods of the controller.
 
 ### Methods
+The methods of a controller are the functions that govern the changes of state of an entity. Each method can accept both variables primary (int, float, string...), entity and controller type as data input parameters and output return.
+
+You can create **public** methods, directly callable to modify the behavior of an instance, or **private** methods indirectly callable from public, both can act on the internal attributes of the controller and on the state of the fields of an entity. It is advisable to insert the logic that acts on the internal attributes of the controller into private methods, while changing the entity fields in public methods. This could be a good programmatic division (SoC), also helping to organize the code, but it is not always applicable, so the developer is left freedom for this.
+
+**Protected** methods do not exist because in reality a private method can always be overwritten on the hereditary controller.
 
 ### Sub-Class
 
