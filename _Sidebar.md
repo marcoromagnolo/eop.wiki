@@ -13,9 +13,9 @@
   - [Sub-Class](https://github.com/marcoromagnolo/eop/wiki/Controller#Sub-Class)
   - [Mixin](https://github.com/marcoromagnolo/eop/wiki/Controller#Mixin)
 * [Functionalities](https://github.com/marcoromagnolo/eop/wiki/Functionalities)
-  - Hyper-Polymorphism
-  - Dynamic methods
-  - Multiple inheritance
+  - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
+  - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/FunctionalitiesHyper-polymorphism)
+  - [Multiple inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Multiple-inheritance)
 * [Implementations](https://github.com/marcoromagnolo/eop/wiki/Implementations)
   - Memory management
   - From OOP to EOP
