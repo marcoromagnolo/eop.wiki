@@ -58,10 +58,30 @@ Constructor can only modify the internal attributes of the controller (not entit
 ### Methods
 The methods of a controller are the functions that govern the changes of state of an entity. Each method can accept both variables primary (int, float, string...), entity and controller type as data input parameters and output return.
 
-You can create **public** methods, directly callable to modify the behavior of an instance, or **private** methods indirectly callable from public, both can act on the internal attributes of the controller and on the state of the fields of an entity. It is advisable to insert the logic that acts on the internal attributes of the controller into private methods, while changing the entity fields in public methods. This could be a good programmatic division (SoC), also helping to organize the code, but it is not always applicable, so the developer is left freedom for this.
+You can create:
+* **public methods**: directly callable from instance (like OOP)
+* **private methods**: indirectly callable from instance (ex. from public methods), but callable from sub-controller (different from OOP). 
 
-**Protected** methods do not exist because in reality a private method can always be overwritten on the hereditary controller.
+Both can act on the internal attributes of the controller and on the state of the fields of an entity. It is advisable to insert the logic that acts on the internal attributes of the controller into private methods, while changing the entity fields in public methods. This could be a good programmatic division (SoC), also helping to organize the code, but it is not always applicable, so the developer is left freedom for this.
+
+In OOP the **protected** methods of a class are mainly used to share common functions between the hereditary classes without giving the possibility of direct invocation by the instance, useful for the code reuse. In EOP it simplified by a private method that can always be used by the sub-controller like an OOP protected method. If we need to close controller to inheritance changes (even just a method)is better to make the controller non-extensible (in OOP it is indicated with final). EOP has an additional feature that promotes code reuse with Hyper-Polymorphism.
 
 ### Sub-Class
+Controllers can be organized according to a hierarchy inheritance so that it is always possible to reuse the code contained in the methods as happens in OOP.
+
+In the simplest of the inheritance logic, in the case of single inheritance we can extend a Controller using an Entity equal to or extending the Entity specified in the super-controller. In this way the sub-controller will be able to specify new behaviors for the new fields of an Entity, instead in the super-controller we will limit the use to the known fields of the Entity. Remember that while the internal attributes remain closely linked to the controller and therefore cannot be modified by the controller that extends it, the entity is free, therefore its fields can always be modified by the controllers that manage it (only through the methods, not constructors).
+
+![Single Inheritance](img/ControllerSingleInheritance.png)
+
+*Different case of single inheritance*
+
+In the picture there are 3 types of inheritance, but only 2 are corrects:
+A. ControllerA use EntityX, ControllerB can extends ControllerA by using EntityX.
+B. ControllerA use EntityX without constraints with EntityX, Controller B cannot extends ControllerA and use EntityY.
+C. ControllerA use EntityX extends EntityY, ControllerB can use EntityY.
+
+Inheritance concepts
+
+
 
 ### Mixin
