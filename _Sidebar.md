@@ -14,7 +14,7 @@
   - [Mixin](https://github.com/marcoromagnolo/eop/wiki/Controller#Mixin)
 * [Functionalities](https://github.com/marcoromagnolo/eop/wiki/Functionalities)
   - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
-  - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/FunctionalitiesHyper-polymorphism)
+  - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Hyper-polymorphism)
   - [Multiple inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Multiple-inheritance)
 * [Implementations](https://github.com/marcoromagnolo/eop/wiki/Implementations)
   - Memory management
