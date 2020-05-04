@@ -16,9 +16,11 @@
   - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
   - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Hyper-polymorphism)
   - [Multiple inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Multiple-inheritance)
-* [Implementations](https://github.com/marcoromagnolo/eop/wiki/Implementations)
-  - Memory management
-  - From OOP to EOP
-  - Example
+* [Implementation](https://github.com/marcoromagnolo/eop/wiki/Implementation)
+  - [From OOP to EOP](https://github.com/marcoromagnolo/eop/wiki/Implementation#From-OOP-to-EOP)
+  - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
+  - [Considerations](https://github.com/marcoromagnolo/eop/wiki/Implementation#Considerations)
+  - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/ImplementationEOP-with-Java)
+  - [EOP with new language](https://github.com/marcoromagnolo/eop/wiki/ImplementationEOP-with-new-language)
 * Extra
   - Cross Template
