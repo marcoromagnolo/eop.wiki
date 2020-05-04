@@ -30,9 +30,13 @@ To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic
   - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
   - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Hyper-polymorphism)
   - [Multiple inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Multiple-inheritance)
-* Implementations
-  - Memory management
-  - From OOP to EOP
-  - Example
-* Extra
-  - Cross Template
+* [Implementation](https://github.com/marcoromagnolo/eop/wiki/Implementation)
+  - [From OOP to EOP](https://github.com/marcoromagnolo/eop/wiki/Implementation#From-OOP-to-EOP)
+  - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
+  - [Considerations](https://github.com/marcoromagnolo/eop/wiki/Implementation#Considerations)
+  - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-Java)
+  - [EOP with new language](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-new-language)
+* [Conclusion](https://github.com/marcoromagnolo/eop/wiki/Conclusion)
+
+## References
+Subject-oriented programming: a critique of pure objects (William Harrison, Harold Ossher)
