@@ -2,7 +2,7 @@
 
 ### Example
 
-### Vantaggi
+### Considerations
 
 ### EOP with Java
 
