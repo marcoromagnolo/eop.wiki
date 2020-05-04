@@ -12,7 +12,6 @@ To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic
 
 ## Index
 
-* [Home](https://github.com/marcoromagnolo/eop/wiki)
 * [Introduction](https://github.com/marcoromagnolo/eop/wiki/Introduction)
 * [Entity](https://github.com/marcoromagnolo/eop/wiki/Entity)
   - [Structure](https://github.com/marcoromagnolo/eop/wiki/Entity#Structure)
