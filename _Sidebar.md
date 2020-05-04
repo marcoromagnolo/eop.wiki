@@ -20,7 +20,7 @@
   - [From OOP to EOP](https://github.com/marcoromagnolo/eop/wiki/Implementation#From-OOP-to-EOP)
   - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
   - [Considerations](https://github.com/marcoromagnolo/eop/wiki/Implementation#Considerations)
-  - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/ImplementationEOP-with-Java)
-  - [EOP with new language](https://github.com/marcoromagnolo/eop/wiki/ImplementationEOP-with-new-language)
+  - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-Java)
+  - [EOP with new language](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-new-language)
 * Extra
   - Cross Template
