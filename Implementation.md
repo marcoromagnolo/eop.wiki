@@ -36,3 +36,22 @@ We can at any time initialize the instance of Learner with Student to use the st
 ### EOP with Java
 
 ### EOP with new language
+
+#### Memory management
+
+What happens in memory when an initialization occurs?
+In the following picture there is an example of how the initialization operations are managed in memory, in detail we have a ControllerA which manages the EntityY and the ConotrollerB which extends ConotrollerA.
+
+![Slice Layout](img/SliceLayout.png)
+
+*Memory management*
+
+The EntityY instance can be initialized both with ControllerA and with ControllerB. To simplify the explanation, imagine that there is an instance related to the entity that has a **pointer to the controller instance** (controller_ptr *), not directly accessible, which is appropriately updated with the reference of the controller instance that initialized it or reinitialized, so that is managing it at that time. Each instance of the controller in turn keeps a **pointer to the instance of the entity** (entity_ptr *) that is managing it at that time.
+
+Then we perform the following operations as shown in the picture:
+
+1. Let's initiate EntityY with ControllerA: controller_ptr* of EntityY points to ControllerA while entity_ptr* of ControllerA points to EntityY.
+2. Re-initiate EntityY with ControllerB: controller_ptr* of EntityY points to ControllerB while entity_ptr* of ControllerB points to EntityY.
+3. Re-initializing EntityY with ControllerA like as the first point, without loss of the acquired status we can continue to use the functions of the ControllerA.
+
+This favors the minimum consumption of memory thanks to the recycling of the instances to maintain the status according to the desired behavior.
