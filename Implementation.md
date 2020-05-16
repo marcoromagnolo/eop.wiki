@@ -31,15 +31,7 @@ And then we create the following controllers:
 We managed to avoid forced inheritance by applying a content separation, allowing the reuse of the code.
 We can at any time initialize the instance of Learner with Student to use the study() method and reinitialize the instance with Athlete using the recycling of instances, to invoke the exercise() method but always keeping the fields "identifier" and "preparation ". Moreover in a list iteration of Tutors can call the teach() method, on different instances (Professor and Coach types) without super-class common method.
 
-### EOP with Java
-
-Using EOP means applying a paradigm to our favorite programming language, or creating a language that guides us directly towards the obligatory use of this solution.
-In this case, we choose to apply the EOP paradigm to Java to obtain the 3 main functions: instance recycling, hyper-polymorphism and dynamic inheritance.
-
-
-### EOP with new language
-
-#### Memory management
+### Memory management
 
 What happens in memory when an initialization occurs?
 In the following picture there is an example of how the initialization operations are managed in memory, in detail we have a ControllerA which manages the EntityY and the ConotrollerB which extends ConotrollerA.
@@ -57,3 +49,11 @@ Then we perform the following operations as shown in the picture:
 3. Re-initializing EntityY with ControllerA like as the first point, without loss of the acquired status we can continue to use the functions of the ControllerA.
 
 This favors the minimum consumption of memory thanks to the recycling of the instances to maintain the status according to the desired behavior.
+
+### EOP with Java
+
+Using EOP means applying a paradigm to our favorite programming language, or creating a language that guides us directly towards the obligatory use of this solution.
+In this case, we choose to apply the EOP paradigm to Java to obtain the 3 main functions: instance recycling, hyper-polymorphism and dynamic inheritance.
+
+
+### EOP with new language
