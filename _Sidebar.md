@@ -19,7 +19,7 @@
 * [Implementation](https://github.com/marcoromagnolo/eop/wiki/Implementation)
   - [From OOP to EOP](https://github.com/marcoromagnolo/eop/wiki/Implementation#From-OOP-to-EOP)
   - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
-  - [Considerations](https://github.com/marcoromagnolo/eop/wiki/Implementation#Considerations)
+  - [Memory management](https://github.com/marcoromagnolo/eop/wiki/Implementation#Memory-management)
   - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-Java)
   - [EOP with new language](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-new-language)
 * [Conclusion](https://github.com/marcoromagnolo/eop/wiki/Conclusion)
