@@ -62,6 +62,7 @@ To implement EOP only 2 Java classes are needed:
 Just extend these two classes respectively to create entities and controllers. So to initialize an entity: controller we create an entity instance and then use the init() method passing the controller instance to use:
 
 `EntityX entityX = new EntityX();`
+
 `entityX.init(new ControllerY(1, 2, 3));`
 
 If you want to re-initialize:
