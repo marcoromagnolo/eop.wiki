@@ -53,7 +53,30 @@ This favors the minimum consumption of memory thanks to the recycling of the ins
 ### EOP with Java
 
 Using EOP means applying a paradigm to our favorite programming language, or creating a language that guides us directly towards the obligatory use of this solution.
-In this case, we choose to apply the EOP paradigm to Java to obtain the 3 main functions: instance recycling, hyper-polymorphism and dynamic inheritance.
+In this case, we choose to apply the EOP paradigm to Java to obtain the 3 main functions: instance recycling, hyper-polymorphism and dynamic inheritance. Java, however, has very precise rules and must be respected in order to compile its own source code, therefore it is necessary to adapt the EOP logic to the Java syntax.
+To implement EOP only 2 Java classes are needed:
 
+* Entity.java extends this class to create an entity.
+* Controller.java extends this class to create a controller.
+
+Just extend these two classes respectively to create entities and controllers. So to initialize an entity: controller we create an entity instance and then use the init() method passing the controller instance to use:
+
+`EntityX entityX = new EntityX();`
+`entityX.init(new ControllerY(1, 2, 3));`
+
+If you want to re-initialize:
+
+`entityX.init(new ControllerZ("foo"));`
+
+If instead you want to go back to using the instance created by the previous controller:
+
+`entityX.getController(ControllerY.class).getStr();`
+
+If we want to use a controller method bypassing the java compiler we must necessarily use the invoke () method which uses Java reflection:
+
+`String str = entityX.invoke("getStr", String.class);`
+
+It turns out that we are able to apply EOP on Java in an articulated way, forcing the use of certain features in our code, complicating development in the presence of other frameworks. So it is recommended to introduce EOP on an existing project only to take advantage of the functions at a specific point, without distorting the entire project.
+Much more interesting is the use of EOP with a new language ...
 
 ### EOP with new language
