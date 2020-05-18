@@ -59,6 +59,8 @@ To implement EOP only 2 Java classes are needed:
 * Entity.java extends this class to create an entity.
 * Controller.java extends this class to create a controller.
 
+You can found the project here: [EOP-Java](https://github.com/marcoromagnolo/eop/tree/master/eop-java)
+
 Just extend these two classes respectively to create entities and controllers. So to initialize an entity: controller we create an entity instance and then use the init() method passing the controller instance to use:
 
 `EntityX entityX = new EntityX();`
