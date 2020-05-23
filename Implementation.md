@@ -83,5 +83,8 @@ It turns out that we are able to apply EOP on Java in an articulated way, forcin
 Much more interesting is the use of EOP with a new language ...
 
 ### EOP with new language
-This is a sample project:
+
+
+This is a sample project [Ecommerce Example](https://github.com/marcoromagnolo/eop/tree/master/eop-new-language/example-ecommerce):
+
 ![Example](img/new-lang-example1.png)
