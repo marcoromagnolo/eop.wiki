@@ -83,3 +83,5 @@ It turns out that we are able to apply EOP on Java in an articulated way, forcin
 Much more interesting is the use of EOP with a new language ...
 
 ### EOP with new language
+This is a sample project:
+![Example](img/new-lang-example1.png)
