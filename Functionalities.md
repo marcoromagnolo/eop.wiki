@@ -1,3 +1,15 @@
+### Dynamic Typed Instance
+
+The entity is the key component of the paradigm that allows you to diversify your behavior with respect to OOP and one of the key concepts on which EOP is based is applied to it. Thanks to the dynamic typing of the instances, it is possible to initialize an entity with one of the designated controllers and to be able to invoke the methods of a controller without specifying its type. For example, if we initialize EntityX with the ControllerA, we can invoke the entity's methods without specifying controller type.
+
+![DynamicTypedInstance](img/DynamicTypedInstance.png)
+
+Create an entity instance:
+`EntityX x = EntityX ← ControllerA`
+
+The results are the same:
+`x.test() = ((ControllerA) x).test()`
+
 ### Instance Recycling
 
 In OOP, polymorphism is a very important feature, in EOP it is expanded to add additional features. Each controller entrusts its entity with the right to use its constructor and all its methods to change the state of the entity instance:controller. The possibility to initialize an instance and then reinitialize the same with another controller allows to obtain different behaviors always acting on the same state variables. Whenever an entity is reinitialized with a new controller, its fields are not initialized again but retain the previous state left by the old controller, this is because re-initialization is always invoked by the constructor who, however, does not work with the fields of the entity, but only with internal controller attributes.
