@@ -4,6 +4,8 @@ The entity is the key component of the paradigm that allows you to diversify you
 
 ![DynamicTypedInstance](img/DynamicTypedInstance.png)
 
+*Entity and Controller definitions*
+
 Create an entity instance:
 `EntityX x = EntityX ← ControllerA`
 
