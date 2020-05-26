@@ -32,7 +32,7 @@ We create three instances that invoke the test () method respectively:
 * EntityX b = EntityX ← ControllerB
 * EntityX c = EntityX ← ControllerC
 
-Three EntityX related instances initialized with three different controllers respectively, can be iterated in a list can invoke the test() method dynamically, thanks to Dynamic Typed Instance it don't care about specifying controller type:
+Three EntityX related instances initialized with three different controllers respectively, can be iterated in a list can invoke the test() method dynamically, thanks to *Dynamic Typed Instance* it don't care about specifying controller type:
 * a.test()
 * b.test()
 * c.test() 
