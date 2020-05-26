@@ -75,7 +75,7 @@ If instead you want to go back to using the instance created by the previous con
 
 `entityX.getController(ControllerY.class).getStr();`
 
-If we want to use a controller method bypassing the java compiler we must necessarily use the invoke () method which uses Java reflection:
+If we want to use a controller method by using *Dynamic Typed Instance* we must necessarily use the invoke () method which uses Java reflection:
 
 `String str = entityX.invoke("getStr", String.class);`
 
