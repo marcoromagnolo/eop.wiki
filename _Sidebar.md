@@ -13,6 +13,7 @@
   - [Sub-Class](https://github.com/marcoromagnolo/eop/wiki/Controller#Sub-Class)
   - [Mixin](https://github.com/marcoromagnolo/eop/wiki/Controller#Mixin)
 * [Functionalities](https://github.com/marcoromagnolo/eop/wiki/Functionalities)
+  - [Dynamic typed instance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Dynamic-Typed-Instance)
   - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
   - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Hyper-polymorphism)
   - [Multiple inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Multiple-inheritance)
