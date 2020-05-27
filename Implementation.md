@@ -82,8 +82,28 @@ If we want to use a controller method by using *Dynamic Typed Instance* we must 
 It turns out that we are able to apply EOP on Java in an articulated way, forcing the use of certain features in our code, complicating development in the presence of other frameworks. So it is recommended to introduce EOP on an existing project only to take advantage of the functions at a specific point, without distorting the entire project.
 Much more interesting is the use of EOP with a new language ...
 
-### EOP with new language
+### Native EOP language
 
+To take full advantage of the power of the EOP paradigm and use the main features natively, managing memory exactly as recommended by the paradigm, we would need to create a new programming language. Below is an example of what could be a possible writing that facilitates the use of the following properties:
+
+**Dynamic Typed Instance**: the entity that is initialized via the controller can call the controller methods without specifying the type of controller.
+`EntityX x = new EntityX:ControllerY()`
+`x.test()`
+Alternatively, static typing can always be used.
+`x:ControllerY.test()`
+
+**Instance Recycling**: to recycle the entity with a new controller just call it back through its constructor directly from the entity previously instanced.
+`x:ControllerZ()`
+
+**Hyper Polymorphism**: recycling the instances with different controllers promotes this functionality.
+`x:ControllerJ()`
+`x:ControllerK()`
+
+**Dynamic Inheritance**: reinitializing an entity with a new controller we also move its inheritance hierarchy. Controllers can have the same names to manage different entities.
+`ControllerY use EntityY`
+`ControllerZ use EntityY extends ControllerY`
+`EntityY y = new EntityY:ControllerY()`
+`y:ControllerZ()`
 
 This is a sample project [Ecommerce Example](https://github.com/marcoromagnolo/eop/tree/master/eop-new-language/example-ecommerce):
 
