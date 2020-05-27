@@ -35,7 +35,7 @@ To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic
   - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
   - [Considerations](https://github.com/marcoromagnolo/eop/wiki/Implementation#Considerations)
   - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-Java)
-  - [EOP with new language](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-new-language)
+  - [Native EOP Language](https://github.com/marcoromagnolo/eop/wiki/Implementation#Native-EOP-language)
 * [Conclusion](https://github.com/marcoromagnolo/eop/wiki/Conclusion)
 
 ## References
