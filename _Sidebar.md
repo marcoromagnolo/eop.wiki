@@ -22,5 +22,5 @@
   - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
   - [Memory management](https://github.com/marcoromagnolo/eop/wiki/Implementation#Memory-management)
   - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-Java)
-  - [Native EOP Language](https://github.com/marcoromagnolo/eop/wiki/Implementation#Native-EOP-language)
+  - [Native EOP Language](https://github.com/marcoromagnolo/eop/wiki/Implementation#Native-EOP-Language)
 * [Conclusion](https://github.com/marcoromagnolo/eop/wiki/Conclusion)
