@@ -29,7 +29,7 @@ To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic
   - [Dynamic Typed Instance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Dynamic-Typed-Instance)
   - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
   - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Hyper-polymorphism)
-  - [Multiple inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Multiple-inheritance)
+  - [Dynamic Inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Dynamic-Inheritance)
 * [Implementation](https://github.com/marcoromagnolo/eop/wiki/Implementation)
   - [From OOP to EOP](https://github.com/marcoromagnolo/eop/wiki/Implementation#From-OOP-to-EOP)
   - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
