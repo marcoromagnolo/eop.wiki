@@ -4,11 +4,11 @@ Controller is an entity container, can operate with that by apply different beha
 _Entity + Controller = Classe_ 
 
 Controller is made of attributes, constructors and methods, exactly as a class, but with some restrictions:
-* controller attributes always private
-* constructors can modify only controller attributes (called internal attributes) without touching entity fields
-* only methods can modify entity state
-* defining one controller we need to define its entity type
-* controller can access to its defined entity fields.
+* One controller can operate only with **only one entity**, or its super-class.
+* controller **attributes** (called internal attributes) are always **private**
+* **constructors** can modify only internal attributes without touching entity fields
+* only controller's **methods** can modify **entity state**
+* entity fields can be modified only from its controller.
 
 ![Entity + Controller](img/Entity+Controller.png)
 
