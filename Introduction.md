@@ -1,12 +1,12 @@
 EOP is a paradigm that tidies up, without introduce a new way of thinking, but simply aims to improve software development. *Sometimes tidying up we rediscover lost things.*
 
-Imagine you have class in OOP and you can separate the states variables from functions in two containers but maintain a link between them without lose functionalities. 
-* We call Entity who contains the attributes of the class which maintain the instance state 
-* We call Controller who manage the methods of class and change instance behaviors.
+Imagine you have class in OOP and you can separate attributes from methods by creating two containers linked between them without lose functionalities. EOP (Entity Oriented Programming) uses two main concepts:  
+* **Entity:** who contains the attributes of the class which maintain the instance state. When it is initialized acquire controller's methods and work as an object.
+* **Controller:** who manage the methods of class and change instance behaviors. It can contains also attributes but they will not be linked to entity instance, so not accessible outside.
 
-Entity and controller work together like an object created with class, it is possible to create a new instance, use methods, access to attributes but with some precautions. Each Entity-Controller instance can be reinitialized more and more time changing behaviors but not the state.
-One entity can work with its Controller or another, the importance stay on Controllers definitions, also both Entities and controllers can be extend using inheritance. 
-The inheritance of an instance can change by generating dinamic inheritance, as if we could change class hierarchy of an initialized object.
+Entity and controller work together like an object created with class, it is possible to create a new instance, use methods, access attributes but with some precautions. Each Entity-Controller instance can be initialized one or more time by changing behaviors but not the state.
+One entity can work with its controller or another, the importance stay on controllers definitions, also both entities and controllers can be extend using inheritance. 
+The inheritance of an instance can change by generating dynamic inheritance, as if we could change class hierarchy of an initialized object.
 
 Thanks to these functionalities EOP optimizes code reuse, error limitation, separation of concerns, memory savings.
 If we could assign a dimensional order for the programming paradigms:
