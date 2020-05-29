@@ -12,7 +12,7 @@ In OOP classes we can find visibility attribute specifiers used for limit public
 In fact when a controller will chose to work with an entity, no fields can be added or removed from the structure through its methods, but only changes the already defined fields.
 
 ### Controller Link
-Entity is the main actor on this paradigm, because it maintain the instance related to its fields state, thus contain a link with the controller that using it. Yes the entity is made to be used from controller and not the other way around, this behavior permit to separate concerns but maintain the same functionalities of an object in OOP, by calling methods and access attributes. The entity work as an object after it was been "influenced" from a controller.
+Entity is the main actor on this paradigm, because it maintain the instance related to its fields state and contains a link with the controller that using it. The entity is made to be used from controller and not the other way around, this behavior permit to separate concerns but maintain the same functionalities of an object in OOP, by calling methods and access attributes. When an entity is initialized so it was been "influenced" from a controller work as an object after.
 On the next chapters when we speak about "entity is initialized with controller" or more simply "entity is initialized", it means that (with and example): 
 1. a well defined EntityX is instantiated with ControllerY
 2. the instance created can access to EntityX fields and use the ControllerY methods
