@@ -15,7 +15,7 @@ Controller is made of attributes, constructors and methods, exactly as a class, 
 *Entity + Controller with a class diagram*
 
 ### Initialization
-Every Controller can initialize a new instance of its well defined entity. Continuing with example of EntityY and ControllerX we can create an instance of EntityY:ControllerX (read as EntityY is used with ControllerX) able to call controller's methods ad use entity fields.
+Every Controller can initialize a new instance of its well defined entity. We can create an instance of EntityY-ControllerX (read as EntityY is used with ControllerX) able to call controller's methods ad use entity fields.
 There are some rules related to possible entity inheritance usable from controller, with next example all will be clear.
 
 If we define 2 entities and 2 controllers:
