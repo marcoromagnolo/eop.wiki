@@ -76,9 +76,12 @@ In the simplest of the inheritance logic, in the case of single inheritance we c
 *Different case of single inheritance*
 
 In the picture there are 3 types of inheritance, but only 2 are corrects:
-A. ControllerA use EntityX, ControllerB can extends ControllerA by using EntityX.
-B. ControllerA use EntityX which have no constraints with EntityX, Controller B cannot extends ControllerA and use EntityY.
-C. ControllerA use EntityX extends EntityY, ControllerB can use EntityY.
+
+A) ControllerA use EntityX, ControllerB can extends ControllerA by using EntityX.
+
+B) ControllerA use EntityX which have no constraints with EntityX, Controller B cannot extends ControllerA and use EntityY.
+
+C) ControllerA use EntityX extends EntityY, ControllerB can use EntityY.
 
 The concept of multiple inheritance follows more or less the same rules defined in the C ++ language but with the addition of some exceptions regarding entities (same rules of single inheritance). Initialization calls the controller constructors according to the order in which they were declared, also in case of equal inherited methods it is necessary to specify a method that overrides in order not to leave the compiler in ambiguous situations.
 
@@ -89,14 +92,18 @@ In the following example we can see three different multiple inheritance impleme
 *Different case of multiple inheritance*
 
 In the picture there are 3 types of inheritance, but only 2 are corrects:
-A. ControllerA and ControllerB uses EntityX, we can define a ControllerC use EntityX and extends ConotrollerA and ControllerB.
-B. ControllerA and ControllerB uses respectively EntityX and EntityY which have no inheritances constraints, we cannot define a ControllerC that extends ConotrollerA and ControllerB.
-C. ControllerA and ControllerB uses respectively EntityX and EntityY which extends EntityX, we can define a ControllerC that extends ControllerA e ControllerB.
+
+A) ControllerA and ControllerB uses EntityX, we can define a ControllerC use EntityX and extends ConotrollerA and ControllerB.
+
+B) ControllerA and ControllerB uses respectively EntityX and EntityY which have no inheritances constraints, we cannot define a ControllerC that extends ConotrollerA and ControllerB.
+
+C) ControllerA and ControllerB uses respectively EntityX and EntityY which extends EntityX, we can define a ControllerC that extends ControllerA e ControllerB.
 
 ### Mixin
 The Mixin technique allows you to easily reuse a controller code without specifying inheritance constraints. This programming logic has existed for some time and allows to use an alternative mechanism to multiple inheritance to allow easy reuse of the code, without establishing relationships between the classes (which would also extend unnecessary methods), as already happens in different OO languages ( Common List, Python, Ruby, Javascript, Swift, etc.).
 In EOP we cannot modify the instance of an Entity within the Controller that manages it, however we can create a copy and then act on it.
 An example:
+
 * if we have the EntityX used by the ControllerA, and we wanted to use only one of the methods of the ControllerB like testB(),
 * we could create a method in ControllerA called testA (), inside which we could go to invoke testB () through an instance of ControllerB,
 * inside testA (), we make a copy of the internal instance of EntityX (like copying "this" or "self" of an OOP class) and on that we go to initialize with the ControllerB, then we will invoke testB() and we will use it to return in output from testA().
