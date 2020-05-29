@@ -18,33 +18,5 @@ EOP take the concept of a class and separate attributes from methods by creating
 
 To achieve these goals EOP introduce these concepts: dynamic typed instance, hyper polymorphism, dynamic inheritance, instance recycling.
 
-## Index
-
-* [Introduction](https://github.com/marcoromagnolo/eop/wiki/Introduction)
-* [Entity](https://github.com/marcoromagnolo/eop/wiki/Entity)
-  - [Structure](https://github.com/marcoromagnolo/eop/wiki/Entity#Structure)
-  - [Fields](https://github.com/marcoromagnolo/eop/wiki/Entity#Fields)
-  - [Controller Link](https://github.com/marcoromagnolo/eop/wiki/Entity#Controller-Link)
-  - [Sub-Type](https://github.com/marcoromagnolo/eop/wiki/Entity#Sub-Type)
-* [Controller](https://github.com/marcoromagnolo/eop/wiki/Controller)
-  - [Structure](https://github.com/marcoromagnolo/eop/wiki/Controller#Structure)
-  - [Initialization](https://github.com/marcoromagnolo/eop/wiki/Controller#Initialization)
-  - [Constructor](https://github.com/marcoromagnolo/eop/wiki/Controller#Constructor)
-  - [Methods](https://github.com/marcoromagnolo/eop/wiki/Controller#Methods)
-  - [Sub-Class](https://github.com/marcoromagnolo/eop/wiki/Controller#Sub-Class)
-  - [Mixin](https://github.com/marcoromagnolo/eop/wiki/Controller#Mixin)
-* [Functionalities](https://github.com/marcoromagnolo/eop/wiki/Functionalities)
-  - [Dynamic Typed Instance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Dynamic-Typed-Instance)
-  - [Instance recycling](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Instance-recycling)
-  - [Hyper polymorphism](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Hyper-polymorphism)
-  - [Dynamic Inheritance](https://github.com/marcoromagnolo/eop/wiki/Functionalities#Dynamic-Inheritance)
-* [Implementation](https://github.com/marcoromagnolo/eop/wiki/Implementation)
-  - [From OOP to EOP](https://github.com/marcoromagnolo/eop/wiki/Implementation#From-OOP-to-EOP)
-  - [Example](https://github.com/marcoromagnolo/eop/wiki/Implementation#Example)
-  - [Considerations](https://github.com/marcoromagnolo/eop/wiki/Implementation#Considerations)
-  - [EOP with Java](https://github.com/marcoromagnolo/eop/wiki/Implementation#EOP-with-Java)
-  - [Native EOP Language](https://github.com/marcoromagnolo/eop/wiki/Implementation#Native-EOP-language)
-* [Conclusion](https://github.com/marcoromagnolo/eop/wiki/Conclusion)
-
 ## References
 Subject-oriented programming: a critique of pure objects (William Harrison, Harold Ossher)
