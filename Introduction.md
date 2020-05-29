@@ -6,7 +6,6 @@ Imagine you have class in OOP and you can separate attributes from methods by cr
 
 Entity and controller work together like an object created with class, it is possible to create a new instance, use methods, access attributes but with some precautions. Each Entity-Controller instance can be initialized one or more time by changing behaviors but not the state.
 One entity can work with its controller or another, the importance stay on controllers definitions, also both entities and controllers can be extend using inheritance. 
-The inheritance of an instance can change by generating dynamic inheritance, as if we could change class hierarchy of an initialized object.
 
 Thanks to these functionalities EOP optimizes code reuse, error limitation, separation of concerns, memory savings.
 If we could assign a dimensional order for the programming paradigms:
