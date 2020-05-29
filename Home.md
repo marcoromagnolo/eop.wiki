@@ -1,6 +1,6 @@
 EOP (Entity Oriented Programming) is a paradigm for software development based on Separation of Concerns: it make difference between the state of an object and its behavior with first purpose of expand the functionalities of Object Oriented Programming.
 
-_Author: Marco Romagnolo - Email: <romagnolo.marco@gmail.com> - Web: [marcoromagnolo.it](http://marcoromagnolo.it)_
+_Author: Marco Romagnolo - Email: <romagnolo.marco@gmail.com> - Web: [marcoromagnolo.it](http://marcoromagnolo.it)
 
 ## Download
 
