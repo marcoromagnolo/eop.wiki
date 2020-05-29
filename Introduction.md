@@ -1,4 +1,5 @@
-EOP it doesn't introduce a new way of thinking, it simply wants to tidy up and to point out that there is a simpler way to improve software development.
+EOP is a paradigm that tidies up, without introduce a new way of thinking, but simply aims to improve software development. *Sometimes tidying up we rediscover lost things.*
+
 Imagine you have class in OOP and you can separate the states variables from functions in two containers but maintain a link between them without lose functionalities. 
 * We call Entity who contains the attributes of the class which maintain the instance state 
 * We call Controller who manage the methods of class and change instance behaviors.
