@@ -3,12 +3,13 @@ EOP (Entity Oriented Programming) is a paradigm for software development based o
 _Author: Marco Romagnolo - Email: <romagnolo.marco@gmail.com> - Web: [marcoromagnolo.it](http://marcoromagnolo.it)_
 
 ## Abstract
-EOP take the concept of a class and separate attributes from methods by creating respectively a container of state variables called Entity and a container of functions called Controller. Entity and Controller works together into a unique instance but they are born respectively in two different containers, this allow you to low coupling and high cohesion by acts on a microscopic level. It want to take advantage of the already consolidated Object Oriented Programming to simplify some programming aspects by allowing: 
+EOP take the concept of a class and separate attributes from methods by creating respectively a container of state variables called Entity and a container of functions called Controller. Entity and Controller works together into a unique instance but they are born respectively in two different containers, this allow you to low coupling and high cohesion by acts from low level. It want to take advantage of the already consolidated Object Oriented Programming to simplify some programming aspects by allowing: 
 * have small object as possible with useful minimum behaviors
 * create simple class inheritance but reusable and expandable
 * do not force inheritance just to obtain reusable methods
+* achieve dynamism and static when necessary
 
-To achieve these goals EOP introduce these concepts: hyper polymorphism, dynamic inheritance, instance recycling.
+To achieve these goals EOP introduce these concepts: dynamic typed instance, hyper polymorphism, dynamic inheritance, instance recycling.
 
 ## Index
 
