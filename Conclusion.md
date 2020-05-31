@@ -1,3 +1,3 @@
-### Why EOP
+The search for a paradigm like EOP arises from the need to further optimize object-oriented programming, in particular I realized that sometimes inheritance is abused or misused to obtain simple results but with cumbersome algorithms. I have tried to find a solution by studying the work of many, especially those who are present in the references.
 
-### Next step
+The main goal now is to create a new language that can take full advantage of all the features of EOP. However, before arriving at a new language prototype, the intent is to rate as many tests as possible with OOP (using the [Java project](https://github.com/marcoromagnolo/eop/eop-java) previously seen), testing every technical aspect of this paradigm. Readers of this document are encouraged to constructively criticize my work for a better analysis also by opening an issue.
