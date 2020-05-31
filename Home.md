@@ -13,4 +13,9 @@ EOP take the concept of a class and separate attributes from methods by creating
 To achieve these goals EOP introduce these concepts: dynamic typed instance, hyper polymorphism, dynamic inheritance, instance recycling.
 
 ## References
-Subject-oriented programming: a critique of pure objects (William Harrison, Harold Ossher)
+
+* *Subject-oriented programming: a critique of pure objects - William Harrison, Harold Ossher*
+* *The Common Sense of Object Oriented Programming - Trygve Reenskaug*
+* *Design Patterns - The "Gang of Four", Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides*
+* *GRASP - https://it.wikipedia.org/wiki/GRASP*
+
