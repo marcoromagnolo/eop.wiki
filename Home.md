@@ -17,6 +17,7 @@ To achieve these goals EOP introduce these concepts: dynamic typed instance, hyp
 * *[Object Oriented Programming is Bad](https://youtu.be/QM1iUe6IofM)*
 * *[Object Oriented Programming is Inherently Harmful](http://harmful.cat-v.org/software/OO_programming/)*
 * *[Why OO Sucks by Joe Armstrong](http://harmful.cat-v.org/software/OO_programming/why_oo_sucks)*
+* *[Pitfalls of Object Oriented Programming - By Tony Albrecht of Sony Computer Entertainment Europe, Research & Development Division](http://harmful.cat-v.org/software/OO_programming/_pdf/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf)*
 * *[The Common Sense of Object Oriented Programming - Trygve Reenskaug](https://folk.uio.no/trygver/2009/commonsense.pdf)*
 * *[Design Patterns - The "Gang of Four", Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides](https://www.grch.com.ar/docs/unlu.poo/Gamma-DesignPatternsIntro.pdf)*
 * *[KISS principle](https://en.wikipedia.org/wiki/KISS_principle)*
