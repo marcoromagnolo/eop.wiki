@@ -13,8 +13,11 @@ To achieve these goals EOP introduce these concepts: dynamic typed instance, hyp
 
 ## References
 
-* *Subject-oriented programming: a critique of pure objects - William Harrison, Harold Ossher*
-* *The Common Sense of Object Oriented Programming - Trygve Reenskaug*
-* *Design Patterns - The "Gang of Four", Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides*
-* *GRASP - https://it.wikipedia.org/wiki/GRASP*
-
+* *[Subject-oriented programming: a critique of pure objects - William Harrison, Harold Ossher](http://ivizlab.sfu.ca/arya/Papers/SW/SOP.pdf)*
+* *[Object Oriented Programming is Bad](https://youtu.be/QM1iUe6IofM)*
+* *[Object Oriented Programming is Inherently Harmful](http://harmful.cat-v.org/software/OO_programming/)*
+* *[Why OO Sucks by Joe Armstrong](http://harmful.cat-v.org/software/OO_programming/why_oo_sucks)*
+* *[The Common Sense of Object Oriented Programming - Trygve Reenskaug](https://folk.uio.no/trygver/2009/commonsense.pdf)*
+* *[Design Patterns - The "Gang of Four", Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides](https://www.grch.com.ar/docs/unlu.poo/Gamma-DesignPatternsIntro.pdf)*
+* *[KISS principle](https://en.wikipedia.org/wiki/KISS_principle)*
+* *[GRASP (General Responsibility Assignment Software Patterns)](https://it.wikipedia.org/wiki/GRASP)*
