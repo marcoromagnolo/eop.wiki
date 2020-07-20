@@ -46,7 +46,7 @@ Then we perform the following operations as shown in the picture:
 
 1. Let's initiate EntityY with ControllerA: controller_ptr* of EntityY points to ControllerA while entity_ptr* of ControllerA points to EntityY.
 2. Re-initiate EntityY with ControllerB: controller_ptr* of EntityY points to ControllerB while entity_ptr* of ControllerB points to EntityY.
-3. Re-initializing EntityY with ControllerA like as the first point, without loss of the acquired status we can continue to use the functions of the ControllerA.
+3. Go Back by use EntityY with ControllerA like as the first point, without loss of the acquired status from fields, we can continue to use the functions of the ControllerA.
 
 This favors the minimum consumption of memory thanks to the recycling of the instances to maintain the status according to the desired behavior.
 
