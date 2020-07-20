@@ -19,4 +19,4 @@ _"Make everything as simple as possible, but not simpler" - Albert Einstein_
 
 **EOP principle == [KISS principle](https://en.wikipedia.org/wiki/KISS_principle)**
 
-EOP tries to give less freedom to the programmer avoiding a thousand ways of doing one thing, the way is one only, but expandable and reusable, letting the imagination not be limited by technical impositions.
+EOP want to remove frippery from code in favor of practicality, simplicity in code and enhance development speed. The programmer avoiding to waste energy with boundary logic by focus the effort on the real need.
